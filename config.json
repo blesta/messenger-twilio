@@ -1,5 +1,5 @@
 {
-    "version": "2.2.1",
+    "version": "2.2.2",
     "name": "Twilio.name",
     "description": "Twilio.description",
     "authors": [
@@ -10,5 +10,9 @@
     ],
     "types": [
         "sms"
-    ]
+    ],
+    "logo": {
+        "light": "views/default/images/logo.svg",
+        "dark": "views/default/images/logo-dark.svg"
+    }
 }
